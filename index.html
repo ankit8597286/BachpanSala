@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BachpanSala — InAmigos Foundation</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Hind:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  
+</style>
+</head>
+<body>
+
+<!-- NAV  -->
+<nav>
+  <div class="nav-brand">
+    <div class="nav-logo">📚</div>
+    <div>
+      <div class="brand-text">BachpanSala</div>
+      <div class="brand-sub">InAmigos Foundation</div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#lessons">Free Lessons</a></li>
+    <li><a href="#quiz">Quiz</a></li>
+    <li><a href="#progress">Progress</a></li>
+    <li><a href="#volunteer">Volunteer</a></li>
+    <li><a href="#donate" class="btn-donate-nav">❤️ Donate</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-circles">
+    <span></span><span></span><span></span>
+  </div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-badge">🌟 InAmigos Foundation — BachpanSala Project</div>
+      <h1>
+        Har Bacche Ko Milega<br>
+        <span class="highlight">Seekhne Ka Haq</span>
+      </h1>
+      <p>Free quality education for underprivileged children across India. Interactive lessons, fun quizzes, and progress tracking — all in one place, completely free.</p>
+      <div class="hero-btns">
+        <a href="#lessons" class="btn-primary">🎓 Start Learning Free</a>
+        <a href="#volunteer" class="btn-secondary">👋 Volunteer Now</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">2,400+</div>
+          <div class="stat-label">Students</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">180+</div>
+          <div class="stat-label">Volunteers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">6</div>
+          <div class="stat-label">Subjects</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Free</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <span class="card-icon">🎥</span>
+        <h4>Video Lessons</h4>
+        <p>Engaging animated videos in Hindi & English</p>
+      </div>
+      <div class="hero-card">
+        <span class="card-icon">🧠</span>
+        <h4>Smart Quizzes</h4>
+        <p>Test knowledge with fun interactive quizzes</p>
+      </div>
+      <div class="hero-card">
+        <span class="card-icon">📊</span>
+        <h4>Progress Tracker</h4>
+        <p>Track every child's learning journey</p>
+      </div>
+      <div class="hero-card">
+        <span class="card-icon">🏆</span>
+        <h4>Earn Badges</h4>
+        <p>Achievements & leaderboard to stay motivated</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  LESSONS -->
+<section id="lessons">
+  <div class="container">
+    <div class="section-tag">Free Video Lessons</div>
+    <h2 class="section-title">6 Subjects, Infinite Learning</h2>
+    <p class="section-desc">All videos available in Hindi and English. No subscription, no ads, no barriers — just learning.</p>
+
+    <div class="subjects-grid">
+      <div class="subject-card math" onclick="openVideoPlayer('Math')">
+        <span class="subject-icon">🔢</span>
+        <h3>Mathematics</h3>
+        <p>Numbers, shapes, fractions & basic algebra — made fun with visual explanations</p>
+        <span class="lesson-count">42 Videos</span>
+      </div>
+      <div class="subject-card science" onclick="openVideoPlayer('Science')">
+        <span class="subject-icon">🔬</span>
+        <h3>Science</h3>
+        <p>Plants, animals, body, earth & sky — explore the world around us</p>
+        <span class="lesson-count">38 Videos</span>
+      </div>
+      <div class="subject-card english" onclick="openVideoPlayer('English')">
+        <span class="subject-icon">📖</span>
+        <h3>English</h3>
+        <p>Alphabet to sentences — speak, read and write English confidently</p>
+        <span class="lesson-count">55 Videos</span>
+      </div>
+      <div class="subject-card hindi" onclick="openVideoPlayer('Hindi')">
+        <span class="subject-icon">🗣️</span>
+        <h3>Hindi</h3>
+        <p>Varnamala se kahaniyan tak — matra, vyakaran aur lekhan</p>
+        <span class="lesson-count">48 Videos</span>
+      </div>
+      <div class="subject-card art" onclick="openVideoPlayer('Art')">
+        <span class="subject-icon">🎨</span>
+        <h3>Art & Creativity</h3>
+        <p>Drawing, craft, colors and creative expression for young minds</p>
+        <span class="lesson-count">24 Videos</span>
+      </div>
+      <div class="subject-card life" onclick="openVideoPlayer('Life Skills')">
+        <span class="subject-icon">💡</span>
+        <h3>Life Skills</h3>
+        <p>Hygiene, safety, values and basic computer skills for life</p>
+        <span class="lesson-count">30 Videos</span>
+      </div>
+    </div>
+
+    <!-- Sample Videos Row -->
+    <h3 style="font-size:1.2rem; font-weight:700; margin-bottom:1rem; color:var(--ink);">📺 Recently Added</h3>
+    <div class="video-grid">
+      <div class="video-thumb" onclick="showToast('🎥 Video playing! Full YouTube integration can be added.')">
+        <div class="video-preview" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">
+          <span>🔢</span>
+          <div class="play-btn">▶</div>
+          <span class="video-badge">NEW</span>
+        </div>
+        <div class="video-info">
+          <h4>Tables 2 to 10 — Fun Method</h4>
+          <span>Math · Class 2-4 · 12 min</span>
+        </div>
+      </div>
+      <div class="video-thumb" onclick="showToast('🎥 Video playing! Full YouTube integration can be added.')">
+        <div class="video-preview" style="background: linear-gradient(135deg, #0d3b2e, #0a2e22);">
+          <span>🌱</span>
+          <div class="play-btn">▶</div>
+        </div>
+        <div class="video-info">
+          <h4>How Plants Make Food (Hindi)</h4>
+          <span>Science · Class 3-5 · 15 min</span>
+        </div>
+      </div>
+      <div class="video-thumb" onclick="showToast('🎥 Video playing! Full YouTube integration can be added.')">
+        <div class="video-preview" style="background: linear-gradient(135deg, #0d1b40, #0a1230);">
+          <span>🔤</span>
+          <div class="play-btn">▶</div>
+          <span class="video-badge">POPULAR</span>
+        </div>
+        <div class="video-info">
+          <h4>English Vowels & Consonants</h4>
+          <span>English · Beginner · 10 min</span>
+        </div>
+      </div>
+      <div class="video-thumb" onclick="showToast('🎥 Video playing! Full YouTube integration can be added.')">
+        <div class="video-preview" style="background: linear-gradient(135deg, #3d1515, #2e0d0d);">
+          <span>💧</span>
+          <div class="play-btn">▶</div>
+        </div>
+        <div class="video-info">
+          <h4>Water Cycle Explained Simply</h4>
+          <span>Science · Class 4-6 · 18 min</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+  <div class="container">
+    <div class="section-tag">Knowledge Check</div>
+    <h2 class="section-title">Test Your Learning! 🧠</h2>
+    <p class="section-desc">Fun quizzes after every lesson. Earn points, unlock badges, and see how much you've learned!</p>
+
+    <div class="quiz-container" id="quizBox">
+      <div class="quiz-header">
+        <span class="quiz-q-num" id="qNum">Q 1 / 5</span>
+        <div class="quiz-progress-bar">
+          <div class="quiz-progress-fill" id="qProgressFill" style="width: 20%;"></div>
+        </div>
+        <span style="font-size:0.85rem; color:rgba(255,255,255,0.5);">🌟 Science Quiz</span>
+      </div>
+
+      <div class="quiz-question" id="qText"></div>
+      <div class="quiz-options" id="qOptions"></div>
+
+      <div class="quiz-result-msg" id="qResultMsg"></div>
+
+      <div style="display:flex; align-items:center; justify-content:space-between;">
+        <div class="quiz-score">
+          <span style="font-size:0.85rem; color:rgba(255,255,255,0.5);">Score:</span>
+          <span class="score-badge" id="scoreDisplay">0</span>
+          <span style="font-size:0.85rem; color:rgba(255,255,255,0.5);">pts</span>
+        </div>
+        <button class="quiz-btn" id="nextBtn" onclick="nextQuestion()" disabled>Next →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  PROGRESS  -->
+<section id="progress">
+  <div class="container">
+    <div class="section-tag">Progress Tracker</div>
+    <h2 class="section-title">Har Din, Thodi Aur Aaage 📈</h2>
+    <p class="section-desc">Track each child's learning journey. Parents and teachers can monitor progress and celebrate every milestone.</p>
+
+    <div class="progress-layout">
+      <!-- Student Card -->
+      <div class="student-card">
+        <div class="student-header">
+          <div class="student-avatar">RA</div>
+          <div class="student-info">
+            <h4>Riya Ansari</h4>
+            <p>BachpanSala — Jaipur Center</p>
+          </div>
+          <span class="level-badge">⭐ Level 4 Learner</span>
+        </div>
+
+        <div class="subject-progress">
+          <div class="subject-progress-header">
+            <span>🔢 Mathematics</span>
+            <span>72%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width:72%; background: linear-gradient(90deg, #F59E0B, #FCD34D);"></div>
+          </div>
+        </div>
+
+        <div class="subject-progress">
+          <div class="subject-progress-header">
+            <span>🔬 Science</span>
+            <span>58%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width:58%; background: linear-gradient(90deg, #10B981, #6EE7B7);"></div>
+          </div>
+        </div>
+
+        <div class="subject-progress">
+          <div class="subject-progress-header">
+            <span>📖 English</span>
+            <span>85%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width:85%; background: linear-gradient(90deg, #3B82F6, #93C5FD);"></div>
+          </div>
+        </div>
+
+        <div class="subject-progress">
+          <div class="subject-progress-header">
+            <span>🗣️ Hindi</span>
+            <span>91%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width:91%; background: linear-gradient(90deg, var(--saffron), var(--yellow));"></div>
+          </div>
+        </div>
+
+        <div class="achievements">
+          <div class="achievement earned">🏅 First Quiz</div>
+          <div class="achievement earned">🔥 7-Day Streak</div>
+          <div class="achievement earned">📚 10 Lessons</div>
+          <div class="achievement">🌟 50 Lessons</div>
+          <div class="achievement">🏆 Top Scorer</div>
+        </div>
+      </div>
+
+      <!-- Leaderboard -->
+      <div>
+        <div class="leaderboard">
+          <div class="leaderboard-header">
+            <h3>🏆 This Week's Top Learners</h3>
+          </div>
+          <div class="leaderboard-row">
+            <span class="rank-num gold">🥇</span>
+            <div class="rank-avatar" style="background: linear-gradient(135deg,#F59E0B,#FCD34D);">AR</div>
+            <span class="rank-name">Aarav Raj</span>
+            <div>
+              <div class="rank-points">1,240 pts</div>
+              <div class="rank-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <div class="leaderboard-row">
+            <span class="rank-num silver">🥈</span>
+            <div class="rank-avatar" style="background: linear-gradient(135deg,#6366F1,#8B5CF6);">SK</div>
+            <span class="rank-name">Sneha Khan</span>
+            <div>
+              <div class="rank-points">1,095 pts</div>
+              <div class="rank-stars">⭐⭐⭐⭐½</div>
+            </div>
+          </div>
+          <div class="leaderboard-row" style="background: #FFFBF5;">
+            <span class="rank-num bronze">🥉</span>
+            <div class="rank-avatar" style="background: linear-gradient(135deg,var(--saffron),var(--yellow));">RA</div>
+            <span class="rank-name">Riya Ansari (You!)</span>
+            <div>
+              <div class="rank-points">980 pts</div>
+              <div class="rank-stars">⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <div class="leaderboard-row">
+            <span class="rank-num">4</span>
+            <div class="rank-avatar" style="background: linear-gradient(135deg,#10B981,#6EE7B7);">MP</div>
+            <span class="rank-name">Mohammed Patel</span>
+            <div>
+              <div class="rank-points">875 pts</div>
+              <div class="rank-stars">⭐⭐⭐½</div>
+            </div>
+          </div>
+          <div class="leaderboard-row">
+            <span class="rank-num">5</span>
+            <div class="rank-avatar" style="background: linear-gradient(135deg,#EC4899,#F9A8D4);">PG</div>
+            <span class="rank-name">Priya Gupta</span>
+            <div>
+              <div class="rank-points">820 pts</div>
+              <div class="rank-stars">⭐⭐⭐</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="background: white; border-radius:16px; padding:1.5rem; border: 1.5px solid var(--border); margin-top: 1.2rem;">
+          <h4 style="font-size:0.95rem; font-weight:700; margin-bottom:1rem; color:var(--ink);">📅 This Week's Activity</h4>
+          <div style="display:flex; gap:0.4rem; align-items:flex-end; height:80px;">
+            <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+              <div style="width:100%; background:var(--saffron); border-radius:4px 4px 0 0; opacity:0.4; height:30px;"></div>
+              <span style="font-size:0.65rem; color:var(--ink-light);">Mon</span>
+            </div>
+            <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+              <div style="width:100%; background:var(--saffron); border-radius:4px 4px 0 0; opacity:0.65; height:50px;"></div>
+              <span style="font-size:0.65rem; color:var(--ink-light);">Tue</span>
+            </div>
+            <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+              <div style="width:100%; background:var(--saffron); border-radius:4px 4px 0 0; opacity:0.5; height:40px;"></div>
+              <span style="font-size:0.65rem; color:var(--ink-light);">Wed</span>
+            </div>
+            <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+              <div style="width:100%; background:var(--saffron); border-radius:4px 4px 0 0; height:65px;"></div>
+              <span style="font-size:0.65rem; color:var(--ink-light);">Thu</span>
+            </div>
+            <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+              <div style="width:100%; background:var(--saffron); border-radius:4px 4px 0 0; opacity:0.8; height:55px;"></div>
+              <span style="font-size:0.65rem; color:var(--ink-light);">Fri</span>
+            </div>
+            <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+              <div style="width:100%; background:var(--green); border-radius:4px 4px 0 0; opacity:0.6; height:45px;"></div>
+              <span style="font-size:0.65rem; color:var(--ink-light);">Sat</span>
+            </div>
+            <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+              <div style="width:100%; background:var(--green); border-radius:4px 4px 0 0; opacity:0.3; height:20px;"></div>
+              <span style="font-size:0.65rem; color:var(--ink-light);">Sun</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOLUNTEER  -->
+<section id="volunteer">
+  <div class="container">
+    <div class="volunteer-layout">
+      <div>
+        <div class="section-tag">Join Us</div>
+        <h2 class="section-title">Become a Volunteer Teacher</h2>
+        <p class="section-desc">Share your knowledge, change a life. Teach online or offline — even 2 hours a week makes a huge difference.</p>
+
+        <div class="volunteer-benefits">
+          <div class="benefit-item">
+            <div class="benefit-icon" style="background:#FFF8EE;">📜</div>
+            <div class="benefit-text">
+              <h4>Certificate of Recognition</h4>
+              <p>Official InAmigos volunteer certificate — great for LinkedIn and resume</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon" style="background:var(--green-light);">🌍</div>
+            <div class="benefit-text">
+              <h4>Real Social Impact</h4>
+              <p>Directly improve lives of underprivileged children across India</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon" style="background:var(--blue-light);">👥</div>
+            <div class="benefit-text">
+              <h4>Join a Community</h4>
+              <p>Connect with 180+ volunteers, educators and changemakers</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon" style="background:var(--purple-light);">🎓</div>
+            <div class="benefit-text">
+              <h4>Flexible Commitment</h4>
+              <p>Teach your subject — online via Zoom or offline at centers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="volunteer-form">
+        <h3>🙋 Sign Up to Volunteer</h3>
+        <p>We'll reach out within 48 hours!</p>
+
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Aapka naam..." id="vName" />
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="example@email.com" id="vEmail" />
+        </div>
+        <div class="form-group">
+          <label>City</label>
+          <input type="text" placeholder="Aap kahan se hain?" id="vCity" />
+        </div>
+        <div class="form-group">
+          <label>Subjects You Can Teach</label>
+          <div class="subject-checkboxes">
+            <span class="subject-chip" onclick="toggleChip(this)">Math</span>
+            <span class="subject-chip" onclick="toggleChip(this)">Science</span>
+            <span class="subject-chip" onclick="toggleChip(this)">English</span>
+            <span class="subject-chip" onclick="toggleChip(this)">Hindi</span>
+            <span class="subject-chip" onclick="toggleChip(this)">Art</span>
+            <span class="subject-chip" onclick="toggleChip(this)">Computers</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Teaching Mode</label>
+          <select id="vMode">
+            <option>Online (Zoom/Meet)</option>
+            <option>Offline (Visit Centers)</option>
+            <option>Both</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Why do you want to volunteer? (Optional)</label>
+          <textarea placeholder="Apni baat bataiye..."></textarea>
+        </div>
+        <button class="btn-primary" style="width:100%; text-align:center;" onclick="submitVolunteer()">
+          🚀 Submit Application
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DONATE -->
+<section id="donate">
+  <div class="container">
+    <div class="section-tag">Support The Mission</div>
+    <h2 class="section-title">Help a Child Learn Today ❤️</h2>
+    <p class="section-desc" style="margin: 0 auto 3rem; text-align:center;">Every rupee goes directly to BachpanSala — education materials, internet access, and teacher training.</p>
+
+    <div class="donate-grid">
+      <div class="donate-card" onclick="selectDonate(this, 100)">
+        <div class="donate-amount">₹100</div>
+        <h4>Starter</h4>
+        <p>Provides a week of online lessons for one child</p>
+        <div class="donate-impact">📱 1 child, 1 week</div>
+      </div>
+      <div class="donate-card featured" onclick="selectDonate(this, 500)">
+        <div class="donate-amount">₹500</div>
+        <h4>Champion</h4>
+        <p>Covers one month of learning materials and internet for a child</p>
+        <div class="donate-impact">📚 1 child, 1 month</div>
+      </div>
+      <div class="donate-card" onclick="selectDonate(this, 2000)">
+        <div class="donate-amount">₹2,000</div>
+        <h4>Guardian</h4>
+        <p>Sponsors full semester education for one underprivileged child</p>
+        <div class="donate-impact">🎓 1 child, 1 semester</div>
+      </div>
+    </div>
+
+    <div class="donate-cta-area">
+      <a href="https://www.inamigos.in/donate" target="_blank" class="btn-donate-big" onclick="showToast('Redirecting to InAmigos donation page... ❤️')">
+        ❤️ Donate via InAmigos.in
+        <span style="font-size:1rem;">→</span>
+      </a>
+      <div class="trust-badges">
+        <div class="trust-item">✅ Registered NGO</div>
+        <div class="trust-item">🔒 80G Tax Benefit</div>
+        <div class="trust-item">💯 100% Transparent</div>
+        <div class="trust-item">🇮🇳 Made in India</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  FOOTER  -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>BachpanSala</h3>
+      <p>A digital learning initiative by InAmigos Foundation, bringing free quality education to underprivileged children across India.</p>
+      <div style="display:flex; gap:0.8rem;">
+        <a href="#" style="color:var(--saffron); text-decoration:none; font-size:0.8rem; font-weight:600;">🌐 InAmigos.in</a>
+        <a href="#" style="color:rgba(255,255,255,0.4); text-decoration:none; font-size:0.8rem;">LinkedIn</a>
+        <a href="#" style="color:rgba(255,255,255,0.4); text-decoration:none; font-size:0.8rem;">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="#lessons">Math</a></li>
+        <li><a href="#lessons">Science</a></li>
+        <li><a href="#lessons">English</a></li>
+        <li><a href="#lessons">Hindi</a></li>
+        <li><a href="#lessons">Art</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Get Involved</h4>
+      <ul>
+        <li><a href="#volunteer">Volunteer</a></li>
+        <li><a href="#donate">Donate</a></li>
+        <li><a href="#">Partner NGOs</a></li>
+        <li><a href="#">Corporate CSR</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>About</h4>
+      <ul>
+        <li><a href="#">InAmigos Foundation</a></li>
+        <li><a href="#">BachpanSala Project</a></li>
+        <li><a href="#">Impact Report</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 BachpanSala — InAmigos Foundation. Built with ❤️ for India's children.</span>
+    <span>All education is <a href="#lessons">100% free</a></span>
+    <span>Developed By Ankit Kumar </span>
+  </div>
+  
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <span id="toastMsg">Message here</span>
+</div>
+
+<script>
+// ===== QUIZ DATA =====
+const questions = [
+  {
+    q: "Which gas do plants absorb from the air to make food? 🌱",
+    opts: ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    correct: 1
+  },
+  {
+    q: "How many sides does a hexagon have? 🔷",
+    opts: ["5", "6", "7", "8"],
+    correct: 1
+  },
+  {
+    q: "Which is the largest planet in our solar system? 🪐",
+    opts: ["Saturn", "Earth", "Jupiter", "Mars"],
+    correct: 2
+  },
+  {
+    q: "What do we call water in its gas form? 💧",
+    opts: ["Ice", "Mist", "Steam/Vapour", "Dew"],
+    correct: 2
+  },
+  {
+    q: "Which vitamin do we get from sunlight? ☀️",
+    opts: ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+    correct: 3
+  }
+];
+
+let currentQ = 0;
+let score = 0;
+let answered = false;
+
+function renderQuestion() {
+  const q = questions[currentQ];
+  document.getElementById('qNum').textContent = `Q ${currentQ + 1} / ${questions.length}`;
+  document.getElementById('qProgressFill').style.width = `${((currentQ + 1) / questions.length) * 100}%`;
+  document.getElementById('qText').textContent = q.q;
+  document.getElementById('qResultMsg').className = 'quiz-result-msg';
+
+  const opts = document.getElementById('qOptions');
+  opts.innerHTML = '';
+  const letters = ['A', 'B', 'C', 'D'];
+  q.opts.forEach((opt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'quiz-option';
+    btn.innerHTML = `<span class="option-letter">${letters[i]}</span> ${opt}`;
+    btn.onclick = () => selectAnswer(i);
+    opts.appendChild(btn);
+  });
+
+  document.getElementById('nextBtn').disabled = true;
+  answered = false;
+}
+
+function selectAnswer(idx) {
+  if (answered) return;
+  answered = true;
+  const q = questions[currentQ];
+  const opts = document.querySelectorAll('.quiz-option');
+  const resultMsg = document.getElementById('qResultMsg');
+
+  opts[q.correct].classList.add('correct');
+  opts[q.correct].querySelector('.option-letter').textContent = '✓';
+
+  if (idx === q.correct) {
+    score += 20;
+    document.getElementById('scoreDisplay').textContent = score;
+    resultMsg.textContent = '🎉 Sahi jawab! Bilkul correct! +20 points';
+    resultMsg.className = 'quiz-result-msg show correct-msg';
+  } else {
+    opts[idx].classList.add('wrong');
+    opts[idx].querySelector('.option-letter').textContent = '✗';
+    resultMsg.textContent = `❌ Galat jawab. Sahi option tha: ${q.opts[q.correct]}`;
+    resultMsg.className = 'quiz-result-msg show wrong-msg';
+  }
+
+  document.getElementById('nextBtn').disabled = false;
+  if (currentQ === questions.length - 1) {
+    document.getElementById('nextBtn').textContent = 'See Results 🏆';
+  }
+}
+
+function nextQuestion() {
+  if (currentQ < questions.length - 1) {
+    currentQ++;
+    renderQuestion();
+  } else {
+    showQuizResult();
+  }
+}
+
+function showQuizResult() {
+  const stars = score >= 80 ? '⭐⭐⭐' : score >= 40 ? '⭐⭐' : '⭐';
+  const msg = score >= 80 ? 'Excellent! Bahut badhiya! 🎉' : score >= 40 ? 'Achha kiya! Keep it up! 👍' : 'Keep practicing! Koshish karte raho! 💪';
+  document.getElementById('quizBox').innerHTML = `
+    <div style="text-align:center; padding:2rem;">
+      <div style="font-size:4rem; margin-bottom:1rem;">${stars}</div>
+      <h2 style="font-family:'Baloo 2',cursive; font-size:2rem; color:white; margin-bottom:0.5rem;">Quiz Complete!</h2>
+      <p style="color:rgba(255,255,255,0.6); margin-bottom:2rem;">${msg}</p>
+      <div style="background:rgba(255,255,255,0.08); border-radius:16px; padding:1.5rem; margin-bottom:2rem; display:inline-block; min-width:200px;">
+        <div style="font-size:0.8rem; color:rgba(255,255,255,0.5); margin-bottom:0.3rem;">YOUR SCORE</div>
+        <div style="font-family:'Baloo 2',cursive; font-size:3.5rem; font-weight:800; color:var(--yellow);">${score}</div>
+        <div style="font-size:0.85rem; color:rgba(255,255,255,0.4);">out of 100 points</div>
+      </div>
+      <br>
+      <button class="quiz-btn" onclick="restartQuiz()">🔁 Try Again</button>
+    </div>
+  `;
+}
+
+function restartQuiz() {
+  currentQ = 0; score = 0; answered = false;
+  document.getElementById('quizBox').innerHTML = `
+    <div class="quiz-header">
+      <span class="quiz-q-num" id="qNum">Q 1 / 5</span>
+      <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="qProgressFill" style="width:20%;"></div></div>
+      <span style="font-size:0.85rem; color:rgba(255,255,255,0.5);">🌟 Science Quiz</span>
+    </div>
+    <div class="quiz-question" id="qText"></div>
+    <div class="quiz-options" id="qOptions"></div>
+    <div class="quiz-result-msg" id="qResultMsg"></div>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <div class="quiz-score">
+        <span style="font-size:0.85rem;color:rgba(255,255,255,0.5);">Score:</span>
+        <span class="score-badge" id="scoreDisplay">0</span>
+        <span style="font-size:0.85rem;color:rgba(255,255,255,0.5);">pts</span>
+      </div>
+      <button class="quiz-btn" id="nextBtn" onclick="nextQuestion()" disabled>Next →</button>
+    </div>
+  `;
+  renderQuestion();
+}
+
+// ===== VOLUNTEER =====
+function toggleChip(el) {
+  el.classList.toggle('active');
+}
+
+function submitVolunteer() {
+  const name = document.getElementById('vName').value.trim();
+  const email = document.getElementById('vEmail').value.trim();
+  if (!name || !email) {
+    showToast('⚠️ Please fill in your name and email!');
+    return;
+  }
+  showToast(`🎉 ${name}, application submitted! InAmigos team will contact you soon.`);
+  document.getElementById('vName').value = '';
+  document.getElementById('vEmail').value = '';
+  document.getElementById('vCity').value = '';
+}
+
+//  DONATE 
+function selectDonate(card, amount) {
+  document.querySelectorAll('.donate-card').forEach(c => c.style.transform = '');
+  card.style.transform = 'translateY(-8px) scale(1.02)';
+  showToast(`❤️ ₹${amount} selected! Proceeding to donation page...`);
+  setTimeout(() => window.open('https://www.inamigos.in/donate', '_blank'), 800);
+}
+
+// VIDEO 
+function openVideoPlayer(subject) {
+  showToast(`🎥 Opening ${subject} lessons... YouTube integration ready to add!`);
+}
+
+//  TOAST 
+let toastTimer;
+function showToast(msg) {
+  clearTimeout(toastTimer);
+  document.getElementById('toastMsg').textContent = msg;
+  document.getElementById('toast').classList.add('show');
+  toastTimer = setTimeout(() => document.getElementById('toast').classList.remove('show'), 3500);
+}
+
+
+renderQuestion();
+</script>
+</body>
+</html>
